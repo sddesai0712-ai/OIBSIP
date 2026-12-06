@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DataVista Analytics helps teams turn business data into clear, actionable insights.">
+  <title>DataVista Analytics | Turn Data Into Decisions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="DataVista home"><span class="brand-mark">D</span> DataVista<span class="brand-dot">.</span></a>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="#contact">Let's Talk <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> DATA ANALYTICS & BUSINESS INTELLIGENCE</p>
+          <h1>Turn your data into <span>better decisions.</span></h1>
+          <p class="hero-text">Make your numbers meaningful. Explore clear dashboards, practical insights, and smarter ways to understand your business performance.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#services">Explore services <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#about">Discover our approach <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-proof">
+            <div class="proof-avatars" aria-hidden="true"><span>A</span><span>R</span><span>M</span></div>
+            <p><strong>Clarity from complexity</strong><br><span>Analytics made easier to understand</span></p>
+          </div>
+        </div>
+
+        <div class="dashboard-wrap" aria-label="Illustrative analytics dashboard">
+          <div class="dashboard-card">
+            <div class="dashboard-top">
+              <div><span class="small-label">OVERVIEW</span><h2>Business performance</h2></div>
+              <span class="period-pill">This quarter⌄</span>
+            </div>
+            <div class="metric-row">
+              <div class="metric"><span>Total revenue</span><strong>₹8.42L</strong><em>↗ 12.8%</em></div>
+              <div class="metric"><span>Customers</span><strong>2,480</strong><em>↗ 8.4%</em></div>
+            </div>
+            <div class="chart-heading"><strong>Revenue trend</strong><span>Last 6 months</span></div>
+            <div class="chart">
+              <div class="chart-y"><span>10L</span><span>7.5L</span><span>5L</span><span>2.5L</span></div>
+              <div class="chart-area">
+                <div class="grid-lines"><i></i><i></i><i></i><i></i></div>
+                <svg viewBox="0 0 440 170" role="img" aria-label="Illustrative upward revenue trend line" preserveAspectRatio="none">
+                  <defs><linearGradient id="areaFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#37b7a2" stop-opacity=".25"/><stop offset="100%" stop-color="#37b7a2" stop-opacity="0"/></linearGradient></defs>
+                  <path d="M0 139 C34 130 42 111 82 119 S126 93 160 105 S205 78 239 87 S280 58 320 67 S365 36 400 45 S423 25 440 18 L440 170 L0 170Z" fill="url(#areaFill)"/>
+                  <path d="M0 139 C34 130 42 111 82 119 S126 93 160 105 S205 78 239 87 S280 58 320 67 S365 36 400 45 S423 25 440 18" fill="none" stroke="#159b88" stroke-width="4" stroke-linecap="round"/>
+                  <circle cx="440" cy="18" r="5" fill="#159b88" stroke="white" stroke-width="3"/>
+                </svg>
+                <div class="chart-x"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span></div>
+              </div>
+            </div>
+            <div class="dashboard-bottom"><span><i class="legend-dot"></i> Revenue</span><span class="insight-tag">↑ Positive growth</span></div>
+          </div>
+          <div class="floating-note"><span class="note-icon">✦</span><div><strong>Insight discovered</strong><small>Revenue is trending upward</small></div></div>
+        </div>
+      </div>
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-inner"><span>INSIGHTFUL ANALYSIS</span><span>●</span><span>CLEAR VISUALIZATION</span><span>●</span><span>CONFIDENT DECISIONS</span></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> ABOUT DATAVISTA</p>
+          <h2 class="section-title">Good decisions start with <span>good information.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p>DataVista is a concept analytics brand focused on making business data easier to explore and understand. We bring information together and present it in a clear, useful way.</p>
+          <p>From organizing spreadsheets to visualizing performance, our approach puts clarity first—so teams can focus on what the numbers are telling them.</p>
+          <a class="underlined-link" href="#contact">Learn more about our approach <span>→</span></a>
+        </div>
+      </div>
+      <div class="container value-cards">
+        <article class="value-card"><span class="value-number">01</span><div class="value-icon">⌕</div><h3>Understand the data</h3><p>Bring key information into focus with structured analysis and meaningful metrics.</p></article>
+        <article class="value-card featured-card"><span class="value-number">02</span><div class="value-icon">▥</div><h3>See the full picture</h3><p>Turn complex numbers into visual stories that are simple to explore and share.</p></article>
+        <article class="value-card"><span class="value-number">03</span><div class="value-icon">↗</div><h3>Act with confidence</h3><p>Use clear findings to identify opportunities, monitor progress, and plan ahead.</p></article>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> WHAT WE DO</p><h2 class="section-title">Analytics tools for <span>real-world questions.</span></h2></div>
+          <p class="heading-side-text">A practical toolkit to help transform raw information into insights that people can use.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card"><div class="service-icon blue-icon">▦</div><h3>Data Analysis</h3><p>Explore datasets, identify patterns, and find answers to important business questions.</p><a href="#contact" aria-label="Ask about data analysis">↗</a></article>
+          <article class="service-card"><div class="service-icon green-icon">▥</div><h3>Dashboard Design</h3><p>Bring your key performance indicators together in an easy-to-read dashboard.</p><a href="#contact" aria-label="Ask about dashboard design">↗</a></article>
+          <article class="service-card"><div class="service-icon orange-icon">▤</div><h3>Reporting & Excel</h3><p>Organize information, track results, and create useful recurring reports.</p><a href="#contact" aria-label="Ask about reporting and Excel">↗</a></article>
+          <article class="service-card"><div class="service-icon purple-icon">◉</div><h3>Data Visualization</h3><p>Use charts and visual storytelling to make trends and comparisons easier to see.</p><a href="#contact" aria-label="Ask about data visualization">↗</a></article>
+        </div>
+        <div class="tools-row"><span>TOOLS & TECHNOLOGIES</span><b>Excel</b><b>Power BI</b><b>Tableau</b><b>Python</b><b>SQL</b></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-panel">
+        <div><p class="eyebrow light-eyebrow"><span class="eyebrow-line"></span> LET'S CONNECT</p><h2>Make your next decision a <span>data-informed one.</span></h2><p>Have a question or an idea? Get in touch and let's talk about the possibilities.</p></div>
+        <a class="button button-light" href="mailto:hello@datavista.example">Contact us <span aria-hidden="true">↗</span></a>
+        <div class="contact-decoration">D.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">D</span> DataVista<span class="brand-dot">.</span></a>
+      <p>Turning information into understanding.</p>
+      <div class="footer-links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="mailto:hello@datavista.example">Email</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 DataVista Analytics. Concept landing page.</span><span>Designed with HTML & CSS</span></div>
+  </footer>
+</body>
+</html>
